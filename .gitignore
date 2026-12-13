@@ -1,0 +1,30 @@
+# ---- Large binaries: never commit IPAs or extracted payload trees ----
+*.ipa
+extracted/
+ipas/
+
+# ---- Prebuilt RE/sideloading tools (download yourself) ----
+tools/
+vendor/
+ghidra*/
+Ghidra*/
+*.gpr
+*.gpr.user
+*.rep
+*.rep.user
+*.idb
+*.i64
+
+# ---- Backups & generated analysis artifacts ----
+*.bak
+*.orig
+analysis/*.asm
+analysis/*.log
+
+# ---- Build artifacts ----
+patch/build/
+__pycache__/
+*.pyc
+
+# ---- macOS ----
+.DS_Store

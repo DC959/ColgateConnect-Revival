@@ -1,0 +1,16 @@
+INFO: Analyze all flags starting with sym. and entry0 (aa)
+INFO: Analyze imports (af@@@i)
+INFO: Name local plt stubs from their got relocs (anal.plt)
+INFO: Analyze entrypoint (af@ entry0)
+INFO: Analyze symbols (af@@@s)
+INFO: Recovering variables (afva@@F)
+INFO: Running plugin pre-analysis hooks
+INFO: Analyze all functions arguments/locals (afva@@F)
+=== XREF currentAccount getter ===
+sym.func.10004b6cc 0x10004b788 [CALL:--x] bl sym.imp.KLCore.KLSDKCoreManager.currentAccount.allocator._...Sgvg_
+sym.func.1001c6778 0x1001c680c [CALL:--x] bl sym.imp.KLCore.KLSDKCoreManager.currentAccount.allocator._...Sgvg_
+=== XREF Rx currentAccount ===
+sym.func.10038e084 0x10038e0d8 [CALL:--x] bl sym.imp.RxSwift.Reactive.KLWebServices.KLAccountManager.currentAccount.Observable...o0F0CSgGvg
+sym.func.10038e1e0 0x10038e240 [CALL:--x] bl sym.imp.RxSwift.Reactive.KLWebServices.KLAccountManager.currentAccount.Observable...o0F0CSgGvg
+sym.func.10038e1e0 0x10038e3a0 [CALL:--x] bl sym.imp.RxSwift.Reactive.KLWebServices.KLAccountManager.currentAccount.Observable...o0F0CSgGvg
+=== DONE ===

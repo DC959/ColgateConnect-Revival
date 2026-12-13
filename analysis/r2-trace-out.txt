@@ -1,0 +1,9 @@
+### ANALYSIS START
+Traceback (most recent call last):
+  File "/Users/andeddokira/Documents/ColgateConnect/analysis/r2-trace.py", line 8, in <module>
+    run("aa")
+    ~~~^^^^^^
+  File "/Users/andeddokira/Documents/ColgateConnect/analysis/r2-trace.py", line 5, in run
+    return core.cmd(c)
+           ^^^^
+NameError: name 'core' is not defined
